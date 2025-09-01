@@ -9,6 +9,8 @@
     "@testing-library/jest-dom": "^5.11.6",
     "@testing-library/react": "^11.2.2",
     "@testing-library/user-event": "^12.5.0",
+    "@tsparticles/engine": "^3.9.1",
+    "@tsparticles/react": "^3.0.0",
     "ace-builds": "^1.4.12",
     "antd": "^4.9.2",
     "better-docs": "^2.3.2",
@@ -16,14 +18,13 @@
     "formik": "^2.2.6",
     "intersection-observer": "^0.11.0",
     "lodash": "^4.17.20",
-    "react": "^17.0.1",
+    "react": "^18.3.1",
     "react-ace": "^9.2.1",
-    "react-dom": "^17.0.1",
+    "react-dom": "^18.3.1",
     "react-hexagon": "^1.1.3",
     "react-icons": "^4.1.0",
     "react-is-visible": "^1.1.1",
-    "react-particles-js": "^3.4.1",
-    "react-scripts": "4.0.1",
+    "react-scripts": "^5.0.1",
     "react-spring": "^8.0.27",
     "react-svg-path": "^1.4.3",
     "react-tsparticles": "^1.18.11",
@@ -31,7 +32,7 @@
     "yup": "^0.32.8"
   },
   "scripts": {
-    "start": "react-scripts start",
+    "start": "react-scripts --openssl-legacy-provider start",
     "build": "react-scripts build",
     "test": "react-scripts test --coverage --watchAll=false",
     "eject": "react-scripts eject",
@@ -75,9 +76,20 @@
   },
   "devDependencies": {
     "@material-ui/icons": "^4.11.2",
+    "autoprefixer": "^10.4.21",
     "jsdoc": "^3.6.6",
+    "postcss": "^8.5.6",
+    "postcss-flexbugs-fixes": "^5.0.2",
+    "postcss-loader": "^8.1.1",
+    "postcss-preset-env": "^10.3.1",
     "prettier": "^2.2.1",
     "stylelint": "^13.8.0",
-    "stylelint-config-standard": "^20.0.0"
+    "stylelint-config-standard": "^20.0.0",
+    "tailwindcss": "^4.1.12"
+  },
+  "postcss": {
+    "plugins": {
+      "autoprefixer": {}
+    }
   }
 }
